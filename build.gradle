@@ -108,7 +108,7 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 dependencies {
     implementation("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
-    implementation("net.createmod.ponder:Ponder-NeoForge-${minecraft_version}:${ponder_version}")
+    implementation("net.createmod.ponder:ponder-neoforge:${ponder_version}")
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")
     implementation("dev.ithundxr.createnumismatics:CreateNumismatics-neoforge-${minecraft_version}:${numismatics_version}"){
         exclude group: 'dev.ithundxr.createnumismatics', module: 'CreateNumismatics-common-1.21.1'
